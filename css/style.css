@@ -1,0 +1,37 @@
+body {
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {}
+
+.logo-title {}
+
+.search {}
+
+.search-logo {}
+
+.search-input {}
+
+.cart-button {}
+
+.cart-price {}
+
+.cart-divider {}
+
+.cart-info {}
+
+.cart-icon {}
+
+.cart-count {}
